@@ -32,11 +32,11 @@ I am Priyanshu Singh, a third-year B.Tech student at Lovely Professional Univers
 
 | Project | Description |
 |--------|-------------|
-| 🔗 [Wi-Fi Anomaly Detection System](https://github.com/PriyanshuSingh44/WIFI-anomaly-detection-system) | Distributed, self-learning system that detects anomalies in Wi-Fi traffic using unsupervised ML (Isolation Forest, LOF, Autoencoder) with a real-time Flask + Socket.IO dashboard |
+| 🔗 [RepoMemory](https://github.com/PriyanshuSingh44/Repomemory) | Local retrieval and persistent memory system for AI coding agents, using semantic search, ChromaDB, Sentence Transformers, and MCP to retrieve relevant code and project knowledge. |
+| 🔗 [NetGuard](https://github.com/PriyanshuSingh44/NetGuard) | Distributed, self-learning system that detects anomalies in Wi-Fi traffic using unsupervised ML (Isolation Forest, LOF, Autoencoder) with a real-time Flask + Socket.IO dashboard |
+| 🔗 [Diabetic-Retinopathy-Severity-Grader](https://github.com/PriyanshuSingh44/Diabetic-Retinopathy-Severity-Grader-) | Deep learning-based retinal image classification system for diabetic retinopathy severity grading, featuring image preprocessing, Grad-CAM explainability, and a FastAPI backend. |
 | 🔗 [NLP Semantic Similarity App](https://github.com/PriyanshuSingh44/NLP) | Full-stack NLP web app that measures semantic similarity between sentences using Sentence-BERT (all-MiniLM-L6-v2) and FastAPI, containerized with Docker |
 | 🔗 [Predictive Maintenance Dashboard](https://github.com/PriyanshuSingh44/predictive-maintenance-dashboard) | Interactive dashboard built with Dash + Flask to visualize and predict RUL using an SVR model |
-| 🔗 [House Price Prediction (Intermediate level)](https://github.com/PriyanshuSingh44/house_price_prediction_intermediate) | ML models to predict housing prices using XGBoost and Random Forest (Kaggle Intermediate ML project) |
-| 🔗 [Contact Management System](https://github.com/PriyanshuSingh44/contact-management-system) | A simple terminal-based Contact Management System in Python |
 
 ---
 
